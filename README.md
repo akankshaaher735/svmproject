@@ -1,8 +1,8 @@
-# 🤖 SVM Machine Learning Prediction App
+# 🤖 ProfileIQ — SVM Laptop Ownership Prediction
 
-A modern and interactive Machine Learning web application powered by **Support Vector Machine (SVM)** and Python Flask.
+A machine learning web application built with **Support Vector Machine (SVM)** and Flask to demonstrate binary prediction of laptop ownership from five profile features.
 
-This application uses a trained SVM model to generate predictions through a user-friendly interface featuring a premium Mint Turquoise (#98E8DE) theme, smooth animations and interactive visual elements.
+The saved scikit-learn SVC uses an RBF kernel. The interface accepts user inputs and displays a predicted Yes/No outcome with a decision score.
 
 ## ✨ Features
 
@@ -16,6 +16,15 @@ This application uses a trained SVM model to generate predictions through a user
 - 📱 Responsive design for different devices
 - 🌙 Dark/Light mode toggle
 - 🔔 Interactive notifications and validation
+
+## Model inputs and limitations
+
+- Age, Gender, Region, Occupation, Income
+- Output: Has a laptop / No laptop
+- Algorithm: SVC with RBF kernel (C = 1.0)
+- The model was saved without probability estimates; its decision score is not a confidence percentage.
+
+The app maps categorical options to numeric codes. Some training category labels are missing, so the original mappings must be confirmed before using the predictions. The training dataset source, train/test split and held-out performance metrics are not documented in this README. These should be recorded before relying on model performance. Use this as an educational example and not for decisions about individuals.
 
 ## 🛠️ Technologies Used
 
@@ -51,7 +60,7 @@ The objective of this project is to integrate a trained Support Vector Machine m
 
 **Akanksha Aher**
 
-Aspiring Data Science | Machine Learning | Python | Data Science
+Aspiring Data Scientist | Machine Learning | Python
 
 ---
 
