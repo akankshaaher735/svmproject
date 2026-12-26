@@ -1,4 +1,4 @@
-# 🤖 ProfileIQ — SVM Laptop Ownership Prediction
+# ProfileIQ — Laptop ownership prediction using Support Vector Machine.
 
 A machine learning web application built with **Support Vector Machine (SVM)** and Flask to demonstrate binary prediction of laptop ownership from five profile features.
 
