@@ -4,6 +4,10 @@ A machine learning web application built with **Support Vector Machine (SVM)** a
 
 The saved scikit-learn SVC uses an RBF kernel. The interface accepts user inputs and displays a predicted Yes/No outcome with a decision score.
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## ✨ Features
 
 - 🤖 SVM-based Machine Learning predictions
